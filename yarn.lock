@@ -5,16 +5,16 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@agentclientprotocol/sdk@npm:2.12.0":
-  version: 2.12.0
-  resolution: "@agentclientprotocol/sdk@npm:2.12.0"
+"@agentclientprotocol/sdk@npm:2.12.1":
+  version: 2.12.1
+  resolution: "@agentclientprotocol/sdk@npm:2.12.1"
   peerDependencies:
     "@modelcontextprotocol/server": ^2.4.0
     zod: ^3.25.76 || ^4.0.0
   peerDependenciesMeta:
     "@modelcontextprotocol/server":
       optional: true
-  checksum: 10c0/9a76fef789e5246243bf52b1f8479c18e31dcfb25d25511080a96ff7c3ea751258fbe229eae043ad20077aba3b7d29d6b17fb4a25fc6d4bde2687604d004ab82
+  checksum: 10c0/c312a223a9db0c19c37679f84355fd390a09346b10430f9c744ed772d426c76ea167be6b6c03a4e297589d1dc3a9cb58c140c6403ecfad0772bb2cb14b5771e6
   languageName: node
   linkType: hard
 
@@ -2779,7 +2779,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/synapse-provider-acp@workspace:libs/synapse-provider-acp"
   dependencies:
-    "@agentclientprotocol/sdk": "npm:2.12.0"
+    "@agentclientprotocol/sdk": "npm:2.12.1"
     "@pixel-brewery/synapse-core": "npm:^0.0.26"
     "@pixel-brewery/synapse-runtime": "npm:^0.0.26"
     zod: "npm:4.6.7"
