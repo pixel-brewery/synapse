@@ -1,3 +1,7 @@
+## 0.0.27 (2026-12-07)
+
+This was a version bump only, there were no code changes.
+
 ## 0.0.26 (2026-11-30)
 
 This was a version bump only, there were no code changes.
