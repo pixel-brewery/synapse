@@ -57,7 +57,7 @@
         "@nx/js": "24.1.1",
         "@nx/workspace": "24.1.1",
         "@rollup/plugin-commonjs": "29.1.1",
-        "@rollup/plugin-json": "6.1.0",
+        "@rollup/plugin-json": "6.2.0",
         "@rollup/plugin-node-resolve": "16.1.0",
         "@swc/helpers": "~0.5.24",
         "@types/node": "26.6.12",

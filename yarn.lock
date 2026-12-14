@@ -2852,7 +2852,7 @@ __metadata:
     "@nx/js": "npm:24.1.1"
     "@nx/workspace": "npm:24.1.1"
     "@rollup/plugin-commonjs": "npm:29.1.1"
-    "@rollup/plugin-json": "npm:6.1.0"
+    "@rollup/plugin-json": "npm:6.2.0"
     "@rollup/plugin-node-resolve": "npm:16.1.0"
     "@swc/helpers": "npm:~0.5.24"
     "@types/node": "npm:26.6.12"
@@ -3015,17 +3015,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/plugin-json@npm:6.1.0":
-  version: 6.1.0
-  resolution: "@rollup/plugin-json@npm:6.1.0"
+"@rollup/plugin-json@npm:6.2.0":
+  version: 6.2.0
+  resolution: "@rollup/plugin-json@npm:6.2.0"
   dependencies:
-    "@rollup/pluginutils": "npm:^5.1.0"
+    "@rollup/pluginutils": "npm:^5.6.0"
   peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 10c0/9400c431b5e0cf3088ba2eb2d038809a2b0fb2a84ed004997da85582f48cd64958ed3168893c4f2c8109e38652400ed68282d0c92bf8ec07a3b2ef2e1ceab0b7
+  checksum: 10c0/d8cfdd1564c3ac0ab474685d1e32fd528c06e20fa76e26aa706220967b4b58b24a4395876bb39082a48e5d3d85cbf96771735ed42af0f195ba3c20ce603d0583
   languageName: node
   linkType: hard
 
@@ -3044,22 +3044,6 @@ __metadata:
     rollup:
       optional: true
   checksum: 10c0/496aa06b8eee9cc02314811007a34111149c92bb8f6eef9595bb35a0937ae260329c248201cd0e34cc62483a295cb952d85a3bd93801af88a80469c8338b16b5
-  languageName: node
-  linkType: hard
-
-"@rollup/pluginutils@npm:^5.1.0":
-  version: 5.5.1
-  resolution: "@rollup/pluginutils@npm:5.5.1"
-  dependencies:
-    "@types/estree": "npm:^1.0.0"
-    estree-walker: "npm:^2.0.2"
-    picomatch: "npm:^4.0.2"
-  peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
-  peerDependenciesMeta:
-    rollup:
-      optional: true
-  checksum: 10c0/c65d8ca919416be0eae8147474118d2bcf7408d39c90dedc09d2fe1a5e8336ea592f06bd526d40febf62bc1ca5cfb93c275d0ebe8014b0e1a4917ef2213ffb6d
   languageName: node
   linkType: hard
 
@@ -6448,7 +6432,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"picomatch@npm:^4.0.2, picomatch@npm:^4.0.4, picomatch@npm:^4.0.7":
+"picomatch@npm:^4.0.4, picomatch@npm:^4.0.7":
   version: 4.0.7
   resolution: "picomatch@npm:4.0.7"
   checksum: 10c0/beb6ae02c43ae44e84883b90830196d9046b1726ead292adcf7f57945e0bb0d992d68563d87e03b484b6f3c9a5c6defda7523477f047d7f0e663f126cc01787f
