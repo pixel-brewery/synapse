@@ -22,7 +22,7 @@
         "name": "synapse-provider-acp"
     },
     "dependencies": {
-        "@agentclientprotocol/sdk": "2.12.1",
+        "@agentclientprotocol/sdk": "2.14.0",
         "@pixel-brewery/synapse-core": "^0.0.29",
         "@pixel-brewery/synapse-runtime": "^0.0.29",
         "zod": "4.6.7"
