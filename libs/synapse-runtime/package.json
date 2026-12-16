@@ -24,7 +24,7 @@
     "dependencies": {
         "@pixel-brewery/synapse-core": "^0.0.29",
         "ajv": "8.20.0",
-        "cross-spawn": "7.0.6"
+        "cross-spawn": "8.0.0"
     },
     "license": "MIT",
     "engines": {
@@ -41,9 +41,6 @@
         "typecheck": "tsc --noEmit -p tsconfig.lib.json && tsc --noEmit -p tsconfig.spec.json",
         "lint": "eslint src",
         "test": "vitest run"
-    },
-    "devDependencies": {
-        "@types/cross-spawn": "6.0.6"
     },
     "keywords": [
         "ai",
