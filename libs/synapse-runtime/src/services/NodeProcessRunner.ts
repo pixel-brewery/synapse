@@ -1,7 +1,7 @@
 // #region Imports
 
 import { AiError } from '@pixel-brewery/synapse-core';
-import crossSpawn from 'cross-spawn';
+import { spawn as crossSpawn } from 'cross-spawn';
 import type { ChildProcess } from 'node:child_process';
 import { join } from 'node:path';
 import { StringDecoder } from 'node:string_decoder';

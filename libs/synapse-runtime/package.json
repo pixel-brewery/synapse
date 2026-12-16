@@ -42,9 +42,6 @@
         "lint": "eslint src",
         "test": "vitest run"
     },
-    "devDependencies": {
-        "@types/cross-spawn": "6.0.6"
-    },
     "keywords": [
         "ai",
         "cli",
